@@ -1,0 +1,14 @@
+# 1. Buat virtual environment (misalnya di ~/venv-heif)
+python3 -m venv ~/venv-heif
+
+# 2. Aktifkan environment
+source ~/venv-heif/bin/activate
+
+# 3. Upgrade pip & install pillow-heif di dalam venv
+pip install --upgrade pip
+pip install pillow-heif
+
+jika terclose terminal masukan Kembali
+
+source ~/venv-heif/bin/activate
+
